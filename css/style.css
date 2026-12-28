@@ -107,6 +107,10 @@ html p a:hover {
 	text-decoration: none;
 }
 
+.about-image {
+    margin-top: -900px;
+}
+
 /*
 *
 * Main Styles
